@@ -1,0 +1,12 @@
+{
+  "name": "asetoorkoo-9-2-final",
+  "version": "9.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

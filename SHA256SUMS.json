@@ -1,0 +1,137 @@
+[
+  {
+    "path": "index.html",
+    "size": 516297,
+    "sha256": "4de5d7e52341bd4dba45de435b54b933bdc077f75b714bf51dace236d567cc34"
+  },
+  {
+    "path": "START-LINUX-MAC.sh",
+    "size": 55,
+    "sha256": "7c139b03ac6220f2336de3fc69e32befb64a562667d0de51b4120a2aa65f1ae0"
+  },
+  {
+    "path": "ADR-092-001-HYBRID-MESSAGING.md",
+    "size": 1582,
+    "sha256": "8479b604ea5e30be7e55ed7a50d20189fad84f9f69a3df7fce70c7071fd0ded7"
+  },
+  {
+    "path": "service-worker.js",
+    "size": 1075,
+    "sha256": "3fd37a6e555cd40089d6d684f25060d2a2cc262180b554f44b1610b7fc8aabdf"
+  },
+  {
+    "path": "LEGACY-PRESERVATION.md",
+    "size": 1311,
+    "sha256": "ce7e4008317a95568f9b2fe88ccd2c45da383ca534ecf6d11fa902f0c7231c98"
+  },
+  {
+    "path": "package.json",
+    "size": 187,
+    "sha256": "a030688a9fae5d45d0220046fbb72be8b936d892da500c2023045ace40636c24"
+  },
+  {
+    "path": "README_FA.md",
+    "size": 5303,
+    "sha256": "ad4078fbc6e195dfe2c9e60fd70185ef6fb536ba0f29e09b75811a01b8be8ca0"
+  },
+  {
+    "path": "START-WINDOWS.bat",
+    "size": 361,
+    "sha256": "355b7905bebd74a3504a63ff462a4589df0a7b01fe2c6f86c9e6153252c26392"
+  },
+  {
+    "path": "messaging-center.js",
+    "size": 9032,
+    "sha256": "6189609e69945696894b13dc8d3dd1fc0fbf1d3c2aebb215ca46045a3837c719"
+  },
+  {
+    "path": "pwa-register.js",
+    "size": 1740,
+    "sha256": "86f4f4c9b0b9937da0405f349d8b1e969b3a9437cbe8832f3ad9417e4eba11dd"
+  },
+  {
+    "path": "server.mjs",
+    "size": 1235,
+    "sha256": "6e9cd0566accfa287abbb6cc701d57410c4b163ae91905284e8a59a8ed6c622c"
+  },
+  {
+    "path": "manifest.webmanifest",
+    "size": 594,
+    "sha256": "15b0ae7493f72422c7bfc7d1392335b2dd2ca4da7508e257344d691feea2d30f"
+  },
+  {
+    "path": "TEST-REPORT_FA.md",
+    "size": 1614,
+    "sha256": "849ce0dbf10fa4dc08f56b659289025abd753865517bd49cd935f80c5f3b8249"
+  },
+  {
+    "path": "legacy_sources/ASETOORKOO-8.2.2-original-index.html",
+    "size": 515838,
+    "sha256": "beb4605b6e5ca6a72718a1fad433aafe93970ed5e99a5ce265387b2c02e1cd20"
+  },
+  {
+    "path": "legacy_sources/ASETOORKOO_Android_Offline_Project(3).zip",
+    "size": 24184,
+    "sha256": "323fe6910c7eb9b1d73646f69fe173bcdd3a7b0235e00efe09bec8191febc811"
+  },
+  {
+    "path": "legacy_sources/ASETOORKOO_Windows11_8_2_2_Offline_Package(1).zip",
+    "size": 23410,
+    "sha256": "0786a036028cbade07da0e1952db900ac224e567818c2c5d0d1dd2e5269d748d"
+  },
+  {
+    "path": "legacy_sources/WebOS-345681991792795392.html",
+    "size": 74077,
+    "sha256": "d9caa4a5c675a51cf4e61b59e5ecd2256609909d53c385040b36c7fab8ae351c"
+  },
+  {
+    "path": "legacy_sources/WebOS-146696780210052864.html",
+    "size": 69235,
+    "sha256": "ee38285d49a7d5706ae710bca63841959f2a535d983e1d6beb064e3e8ef330f2"
+  },
+  {
+    "path": "legacy_sources/ASETOORKOO_Web_8_2_Complete(20261211-154519).zip",
+    "size": 19645,
+    "sha256": "d50d09f91d9e599973687f4a4a54b4f0869e3fd81524b880b8940761a76c06a4"
+  },
+  {
+    "path": "legacy_sources/-6052622502603383039_122026290293812.zip",
+    "size": 93075,
+    "sha256": "07dfa70d385ad2eb4ee4686a54f06504dc82f8a9c2116f71ffd40baa86f09859"
+  },
+  {
+    "path": "legacy_sources/\u0646\u0642\u0634\u0647-\u0631\u0627\u0647-\u0634\u0628\u06a9\u0647-\u062a\u0631\u0634\u06cc\u0632-\u06a9\u0647\u0646-ASETOORKOO_116567914890792.pdf",
+    "size": 50711,
+    "sha256": "5dc64cf6b903e8abf886db9d352172311c9a2ab6cc28966bfc42e8e332f61922"
+  },
+  {
+    "path": "legacy_sources/ASETOORKOO_GitHub_v8.2.2(2).zip",
+    "size": 269046,
+    "sha256": "dd4009e230d3f8bdb269b95db6441c2f5a465074c2102ffc100e61d877bf5886"
+  },
+  {
+    "path": "legacy_sources/ASETOORKOO_8_2_RUN_FIXED(20261211-154518).zip",
+    "size": 19142,
+    "sha256": "99d794281a41f0cf36558cd3870acd97c1e93a9e109c944e015822432cfec8bb"
+  },
+  {
+    "path": "legacy_sources/KINGOS_with_ASETOORKOO(2).html",
+    "size": 807137,
+    "sha256": "99f9937f65cb109637fa75e4aba3fd4a19bd6f903bd35c5fd311fc132678e6d4"
+  },
+  {
+    "path": "assets/icon.svg",
+    "size": 386,
+    "sha256": "ebe540d6b8a4583b1f514ba5f65164796830e7f5bf8e9c1952e246d102e6c9ea"
+  },
+  {
+    "path": "assets/icon-192.png",
+    "size": 5511,
+    "sha256": "9e9316108463d91d1b8478637c0fd35f8031932ba3d1b79fb8cd706f2a95a0aa"
+  },
+  {
+    "path": "assets/icon-512.png",
+    "size": 5511,
+    "sha256": "9e9316108463d91d1b8478637c0fd35f8031932ba3d1b79fb8cd706f2a95a0aa"
+  }
+]
